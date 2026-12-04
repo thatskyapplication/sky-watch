@@ -1,17 +1,4 @@
 {
-	"04573ef8-e64a-4793-bc97-f591f7088db5": {
-		"dates": {
-			"recurring-1793054041506-rqiat59m0": {
-				"end": "2026-12-04T08:00:00.000Z",
-				"start": "2026-12-02T08:00:00.000Z"
-			}
-		},
-		"description": "Enjoy some light when you visit the special event in the Aviary Village Cafe.",
-		"location": "Aviary Village",
-		"schedule": null,
-		"special": true,
-		"title": "Aviary Village Cafe"
-	},
 	"9d9b088d-dd2e-483c-b190-a000fd0311e8": {
 		"dates": {
 			"recurring-1793122112787-k2ajr8t0v": {
